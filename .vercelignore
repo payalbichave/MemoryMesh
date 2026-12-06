@@ -1,0 +1,14 @@
+**/node_modules
+**/.venv
+.venv.orig
+**/__pycache__
+**/.pytest_cache
+**/*.db
+**/.env
+**/.env.local
+frontend/dist
+frontend/test-results
+frontend/e2e
+backend/tests
+docs
+mcp
