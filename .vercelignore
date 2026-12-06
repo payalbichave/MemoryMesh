@@ -12,3 +12,7 @@ frontend/e2e
 backend/tests
 docs
 mcp
+# Docker files are for the local Compose setup, not Vercel
+**/Dockerfile
+frontend/nginx.conf
+docker-compose.yml
